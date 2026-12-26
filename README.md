@@ -1,6 +1,6 @@
 # 手机怎么翻墙？安卓、苹果手机上外网的流程和常见的坑
 
-> 这份说明由 [船锚VPN](https://getchuanmao.com) 团队维护，以我们自己做的船锚为例。
+> 这份说明由 [船锚VPN](https://getchuanmao.com/?from=github-zh-shouji-fanqiang) 团队维护，以我们自己做的船锚为例。
 
 手机翻墙不必折腾节点和代理：装一个 VPN App，点一下连接，手机里的 App 就都经过它。这份说明把重点放在手机上最容易出问题的地方。
 
@@ -8,7 +8,7 @@
 
 安卓是「官网下载安装包 → 安装 → 邮箱注册 → 点连接」；苹果手机多一步，要先装苹果官方的 TestFlight，再从官网跳过去安装。每一步点哪里，见 [科学上网教程：三个平台一张表](https://github.com/chuanmaovpn/kexue-shangwang)。
 
-官网：<https://getchuanmao.com>
+官网：[getchuanmao.com](https://getchuanmao.com/?from=github-zh-shouji-fanqiang)
 
 ## 安卓：装的时候卡住了
 
@@ -48,13 +48,13 @@
 
 **试用收费吗？** 不收。新用户试用 7 天，不用绑卡，到期也不会自动扣费；试用结束后还有每天 200 MB 的免费流量。
 
-**费电、费流量吗？** 见 [开着 VPN 耗电吗？费流量吗？](https://getchuanmao.com/guide-battery-data.html)
+**费电、费流量吗？** 见 [开着 VPN 耗电吗？费流量吗？](https://getchuanmao.com/guide-battery-data.html?from=github-zh-shouji-fanqiang)
 
-**电脑怎么翻墙？** 见 [电脑怎么翻墙、上外网？](https://getchuanmao.com/guide-pc-fanqiang.html)
+**电脑怎么翻墙？** 见 [电脑怎么翻墙、上外网？](https://getchuanmao.com/guide-pc-fanqiang.html?from=github-zh-shouji-fanqiang)
 
 ## 延伸阅读
 
-- [手机怎么翻墙？安卓、iPhone 上外网的方法](https://getchuanmao.com/guide-phone-fanqiang.html)
-- [苹果手机怎么翻墙？不用换外区 Apple ID](https://getchuanmao.com/guide-iphone-fanqiang.html)
-- [安卓手机装不上 VPN 怎么办](https://getchuanmao.com/guide-android-install-fail.html)
-- [全部使用指南](https://getchuanmao.com/guide.html)
+- [手机怎么翻墙？安卓、iPhone 上外网的方法](https://getchuanmao.com/guide-phone-fanqiang.html?from=github-zh-shouji-fanqiang)
+- [苹果手机怎么翻墙？不用换外区 Apple ID](https://getchuanmao.com/guide-iphone-fanqiang.html?from=github-zh-shouji-fanqiang)
+- [安卓手机装不上 VPN 怎么办](https://getchuanmao.com/guide-android-install-fail.html?from=github-zh-shouji-fanqiang)
+- [全部使用指南](https://getchuanmao.com/guide.html?from=github-zh-shouji-fanqiang)

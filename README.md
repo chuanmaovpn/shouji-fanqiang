@@ -46,7 +46,7 @@
 
 ## 常见问题
 
-**试用收费吗？** 不收。新用户试用 7 天，不用绑卡，到期也不会自动扣费；试用结束后还有每天 200 MB 的免费流量。
+**试用收费吗？** 不收。新用户试用 7 天，到期也不会自动扣费；试用结束后还有每天 200 MB 的免费流量。
 
 **费电、费流量吗？** 见 [开着 VPN 耗电吗？费流量吗？](https://getchuanmao.com/guide-battery-data.html?from=github-zh-shouji-fanqiang)
 

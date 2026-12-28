@@ -75,4 +75,5 @@
 - [手机怎么翻墙？安卓、iPhone 上外网的方法](https://getchuanmao.com/guide-phone-fanqiang.html?from=github-zh-shouji-fanqiang)
 - [苹果手机怎么翻墙？不用换外区 Apple ID](https://getchuanmao.com/guide-iphone-fanqiang.html?from=github-zh-shouji-fanqiang)
 - [安卓手机装不上 VPN 怎么办](https://getchuanmao.com/guide-android-install-fail.html?from=github-zh-shouji-fanqiang)
+- [安卓 VPN 推荐怎么看？安装包在哪下载才安全](https://getchuanmao.com/guide-android-vpn-tuijian.html?from=github-zh-shouji-fanqiang)：安装包的四种来源，装完把哪个开关关回去
 - [全部使用指南](https://getchuanmao.com/guide.html?from=github-zh-shouji-fanqiang)
